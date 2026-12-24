@@ -19,7 +19,7 @@ Currently pursuing a PhD focused on digital twins for fusion systems.
 
 ## 🛠️ Tech stack I work with most
 - **Languages**: Python, SQL  
-- **ML/AI**: Deep learning frameworks, TensorFlow experience  
+- **ML/AI**: Deep learning frameworks, TensorFlow, PyTorch experience  
 - **Tools & infra**: Docker, data pipelines, cloud platforms  
 - Always learning: Rust, more advanced ML/optimization techniques
 
