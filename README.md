@@ -5,15 +5,15 @@ Building sustainable digital & fusion technologies
 University of York · United Kingdom
 
 I'm an experienced data scientist working at the intersection of **deep learning**, **data platforms**, and **fusion energy research**.  
-Currently pursuing a PhD focused on digital twins for fusion systems, while incubating a fusion-tech spin-out venture (launch planned 2026–2027).
+Currently pursuing a PhD focused on digital twins for fusion systems.
 
 ## 🔬 What I'm working on
 - Digital twins and simulation for fusion energy research  
 - Deep learning models (medical imaging, nuclear applications, contouring, etc.)  
-- Open-source friendly tools & environments for plasma / divertor research  
-- Preparing a fusion-technology spin-out company
+- Open-source friendly tools & environments for plasma / divertor research
 
 ## 📄 Selected publications
+- **Thermocouple layout optimisation towards divertor digital twins using Bayesian experimental design** (*Fusion Engineering and Design*, 2027, 234, article 116147, doi [10.1016/j.fusengdes.2026.116147](https://doi.org/10.1016/j.fusengdes.2026.116147))
 - **Digital Twins in Fusion Energy Research: Current State and Future Directions** (IEEE)  
 - **Geometric and dosimetric analysis of CT- and MR-based automatic contouring for the EPTN contouring atlas in neuro-oncology** (Physica Medica)
 
@@ -25,7 +25,6 @@ Currently pursuing a PhD focused on digital twins for fusion systems, while incu
 
 ## 💼 Open to work
 Available for **part-time remote freelance/contract data science** roles  
-Rate: £50–£65/hour  
 Particularly interested in: Python • SQL • Docker • AI/ML • data platforms • scientific computing
 
 Feel free to reach out if you're working in energy, fusion, nuclear, medical imaging, or AI-for-science.
