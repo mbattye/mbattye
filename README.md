@@ -1,6 +1,6 @@
 # Hi, I'm Mike Battye 👋
 
-**Data Scientist | PhD Candidate in Fusion Energy Digital Twins**  
+**Scientific ML researcher | PhD candidate, fusion digital twins**  
 Building sustainable digital & fusion technologies  
 University of York · United Kingdom
 
@@ -19,7 +19,7 @@ Currently pursuing a PhD focused on digital twins for fusion systems.
 
 ## 🛠️ Tech stack I work with most
 - **Languages**: Python, SQL  
-- **ML/AI**: Deep learning frameworks, TensorFlow experience  
+- **ML/AI**: Deep learning frameworks, TensorFlow, PyTorch experience  
 - **Tools & infra**: Docker, data pipelines, cloud platforms  
 - Always learning: Rust, more advanced ML/optimization techniques
 
