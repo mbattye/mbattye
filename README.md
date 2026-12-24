@@ -1,6 +1,6 @@
 # Hi, I'm Mike Battye 👋
 
-**Data Scientist | PhD Candidate in Fusion Energy Digital Twins**  
+**Scientific ML researcher | PhD candidate, fusion digital twins**  
 Building sustainable digital & fusion technologies  
 University of York · United Kingdom
 
